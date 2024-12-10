@@ -1,7 +1,6 @@
-# Wellcome to the "How to download" guide!
 Vintage Story ModDB has an upload limit of 48MB and VS Launcher Setup it's almost 100MB in size so I had to think about some alternatives to donwload the launcher.
 
-## Automatic installer
+# Automatic installer
 The easiest option is to download the automatic donwloader and execute it.  
 This will download the latest available version and install it.
 
@@ -20,7 +19,7 @@ This will download the latest available version and install it.
 > This option may throw a few anti-virus warnings.  
 > All apps have to be signed with a 100€-500€ certificate for anti-virus and so on to trust it and I've no money for that xD
 
-## Manual downloading
+# Manual downloading
 If you prefer you can download the installed manually from the [GitHub Releases Page](https://github.com/XurxoMF/vs-launcher/releases).  
 
 1. **Download the .exe file** from the link above like inn the image.  
