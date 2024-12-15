@@ -10,7 +10,7 @@ This page is the Hall of Fame with the name of all the contributors this project
 - **liuyujielol** - Simplified Chinese
 - **LorIlcs** - French
 - **DejFidOFF** - Czech
-- **German** - Brady_The
+- **Brady_The** - German
 
 # Letter of love!
 Thank you very much for joining me and helping me improve VS Launcher during this time.  
