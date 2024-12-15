@@ -11,7 +11,7 @@ First of all you'll need a game version to play... you can install multiple vers
 4. **Press `Install`** and wait a minute while the game is installing  
 5. **DONE!** You're ready use that game version on your installations!  
 
-# 1.1. Add an already installed `Game Version`
+## 1.1. Add an already installed `Game Version`
 If you already have the game installed you don't have to download it again. Just follow this steps to add it to VS Launcher!
 1. **Go to the `Versions` tab** on the left menu  
 ![imagen](https://github.com/user-attachments/assets/9e77c5b4-0f8f-4ddc-bada-cc5216b05eec)
@@ -33,7 +33,7 @@ Installations are, to make it easy, different game data folders with diferent wo
 3. **Press `Add` button** to save your installation
 4. **DONE!** Now you're ready to play!
 
-# 2.1 Add an already installed `Installation`
+## 2.1 Add an already installed `Installation`
 If you already had the game installed you probably had a VintagestoryData folder too with your wolds, mods and configs.  
 If this is the case, you can add it to continue with your journey without loosing data.
 1. **Press the ➕ button** at the bottom of the left menu  
