@@ -1,1 +1,20 @@
-I'll edit this page tomorrow ^^
+- [x] **Base launcher**  
+ The base launcher with Game Versions and Installations management.
+- [x] **Localization/Translation support**  
+ Make the launcher multilingual.
+- [x] **Auto-updates**  
+ To make it easier to get updates. Just open the launcher and it'll get autoupdated.
+- [x] **Logger for bug fixing and easy bug report**  
+ A file where all the things ther launcher did get saved so you can send it with your bug report to make it easier to debug.
+- [ ] **Linux support** (*currently working on this*)  
+ Make the launcher work on Linux with the same functionality as on windows.
+- [ ] **Mod manager page**  
+ A page to install and manage the mods of your instllations.
+- [ ] **Add something interesting to the main page**  
+ Idk what I can add here...
+- [ ] **Auto new game version importer**  
+ When a new version of the game is launcher I've to manually install it, compress the files and upload them to the VS Launcher API for you to download. I want to make this automatic. Less work for me and you don't have to wait hours for me to upload it.
+- [ ] **Server support**  
+ A way to install and manage servers! Just install a new server on the version you want, install the mods you need and press start!
+- [ ] **Modpack suport**  
+ A way to export your installed mods and send them to your friends as `json` probably so they can import them on the installation they want and all the mods will be automatically installed.
