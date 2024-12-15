@@ -1,6 +1,6 @@
 Using VS Launcher is easy. With just a few clicks you'll be ready to play any version you want so, let's see how to do it!
 
-# Install a new `Game Version`
+# 1. Install a new `Game Version`
 First of all you'll need a game version to play... you can install multiple versions like 1.19.2, 1.18.5 and 1.20.0, all of them installed at the same time.  
 1. **Go to the `Versions` tab** on the left menu  
 ![imagen](https://github.com/user-attachments/assets/9e77c5b4-0f8f-4ddc-bada-cc5216b05eec)
@@ -11,7 +11,7 @@ First of all you'll need a game version to play... you can install multiple vers
 4. **Press `Install`** and wait a minute while the game is installing  
 5. **DONE!** You're ready use that game version on your installations!  
 
-# Add an already installed `Game Version`
+# 1.1. Add an already installed `Game Version`
 If you already have the game installed you don't have to download it again. Just follow this steps to add it to VS Launcher!
 1. **Go to the `Versions` tab** on the left menu  
 ![imagen](https://github.com/user-attachments/assets/9e77c5b4-0f8f-4ddc-bada-cc5216b05eec)
@@ -23,7 +23,7 @@ If you already have the game installed you don't have to download it again. Just
 5. **Press the `Add it`** button.
 6. **DONE!** You're ready use that game version on your installations!  
 
-# Add a new `Installation`
+# 2. Add a new `Installation`
 Now that you have a game version installed you need to create an Installation.  
 Installations are, to make it easy, different game data folders with diferent worlds, mods, configs, etc... With this ones you can play the same(or diferent) Game Version with diferent mods and so on without modifing other Installations.
 1. **Press the ➕ button** at the bottom of the left menu  
@@ -33,7 +33,7 @@ Installations are, to make it easy, different game data folders with diferent wo
 3. **Press `Add` button** to save your installation
 4. **DONE!** Now you're ready to play!
 
-# Add an already installed `Installation`
+# 2.1 Add an already installed `Installation`
 If you already had the game installed you probably had a VintagestoryData folder too with your wolds, mods and configs.  
 If this is the case, you can add it to continue with your journey without loosing data.
 1. **Press the ➕ button** at the bottom of the left menu  
@@ -43,7 +43,7 @@ If this is the case, you can add it to continue with your journey without loosin
 3. **Press `Add` button** to save your installation
 4. **DONE!** Now you're ready to play!
 
-# PLAY VINTAGE STORY
+# 3. PLAY VINTAGE STORY
 Now that you've everything created you are ready to play!
 1. **Select the installation** you want to play on the dropdown of the left menu  
 ![imagen](https://github.com/user-attachments/assets/f7200f11-cf5d-4920-af44-85224750ec11)
