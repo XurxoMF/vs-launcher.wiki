@@ -24,6 +24,29 @@ If you already have the game installed you don't have to download it again. Just
 6. **DONE!** You're ready use that game version on your installations!  
 
 # Add a new `Installation`
-Now that you have a game version installed
+Now that you have a game version installed you need to create an Installation.  
+Installations are, to make it easy, different game data folders with diferent worlds, mods, configs, etc... With this ones you can play the same(or diferent) Game Version with diferent mods and so on without modifing other Installations.
+1. **Press the ➕ button** at the bottom of the left menu  
+![imagen](https://github.com/user-attachments/assets/87e588ea-7673-47a7-88c6-82b920030446)
+2. **Name your Installation and select a folder** to save all the data(default folder is recomended)  
+![imagen](https://github.com/user-attachments/assets/d9343d81-b15d-4b66-9d89-2ab83c12b08e)
+3. **Press `Add` button** to save your installation
+4. **DONE!** Now you're ready to play!
 
-I'LLL FINISH IT SOON
+# Add an already installed `Installation`
+If you already had the game installed you probably had a VintagestoryData folder too with your wolds, mods and configs.  
+If this is the case, you can add it to continue with your journey without loosing data.
+1. **Press the ➕ button** at the bottom of the left menu  
+![imagen](https://github.com/user-attachments/assets/87e588ea-7673-47a7-88c6-82b920030446)
+2. **Name your installation and select the folder** where you had your data(VintagestoryData is the default)
+![imagen](https://github.com/user-attachments/assets/d9343d81-b15d-4b66-9d89-2ab83c12b08e)
+3. **Press `Add` button** to save your installation
+4. **DONE!** Now you're ready to play!
+
+# PLAY VINTAGE STORY
+Now that you've everything created you are ready to play!
+1. **Select the installation** you want to play on the dropdown of the left menu  
+![imagen](https://github.com/user-attachments/assets/f7200f11-cf5d-4920-af44-85224750ec11)
+2. **Press the `Play` button** at the bottom of the left menu  
+![imagen](https://github.com/user-attachments/assets/81aaead9-750e-43bf-8cf9-86f10038bb24)
+3. **DONE!** Now you just have to enjoy your jurney on Vintage Story!
