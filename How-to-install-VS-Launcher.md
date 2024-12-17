@@ -26,7 +26,8 @@ chmod +x ./vs-launcher-X.X.X.AppImage
 
 > [!IMPORTANT]
 > When an update is available a new `.AppImage` will be downloaded. When you close VS Launcher, the `vs-launcher-X.X.X.AppImage` will be replaced with the new `vs-launcher-Y.Y.Y.AppImage`.  
-> If you make a link to open it from the Linux menu make sure to rename after the update!  
+> If after update you can't open VS Launcher, make sure to add execute permissions (point 2)  
+> Also if you make a link to open it from the Linux menu make sure to rename after the update!  
 
 ## Dependencies!
 VS Launcher does not need any dependecy to work but Vintage Story does. I wanted to make this process automátically when you run the game but Linux has a lot of distros and I can't personalize it to work on all of them so you'll have to do it manually.  
