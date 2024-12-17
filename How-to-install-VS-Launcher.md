@@ -43,7 +43,7 @@ chmod +x ./dotnet-install.sh
 sudo ./dotnet-install.sh --channel 7.0 --install-dir /usr/lib/dotnet
 ```
 
-2. **Install your graphics driver**
+2. **Install your graphics card driver**  
 You'll have to look up how to do this for your graphics card and your Linux distribution as the combinations are almost endless!
 
 3. **Install OpenAL**
