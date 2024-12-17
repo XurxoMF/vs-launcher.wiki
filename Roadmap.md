@@ -6,7 +6,7 @@
  To make it easier to get updates. Just open the launcher and it'll get autoupdated.
 - [x] **Logger for bug fixing and easy bug report**  
  A file where all the things ther launcher did get saved so you can send it with your bug report to make it easier to debug.
-- [x] **Linux support** 
+- [x] **Linux support**  
  Make the launcher work on Linux with the same functionality as on windows.
 - [ ] **Mod manager page**  
  A page to install and manage the mods of your instllations.
