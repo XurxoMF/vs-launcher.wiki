@@ -25,6 +25,9 @@ chmod +x ./vs-launcher-X.X.X.AppImage
 4. **Open the `.AppImage`** and VS Launcher will be opened automatically.
 
 > [!IMPORTANT]
+> Using `AppImage Launcher` will disable/break autoupdates! Maybe not on every distro but for me it didn't worked.  
+
+> [!IMPORTANT]
 > When an update is available a new `.AppImage` will be downloaded. When you close VS Launcher, the `vs-launcher-X.X.X.AppImage` will be replaced with the new `vs-launcher-Y.Y.Y.AppImage`.  
 > If after update you can't open VS Launcher, make sure to add execute permissions (point 3)  
 > Also if you make a link to open it from the Linux menu make sure to rename after the update!  
