@@ -8,6 +8,10 @@
  A file where all the things ther launcher did get saved so you can send it with your bug report to make it easier to debug.
 - [x] **Linux support**  
  Make the launcher work on Linux with the same functionality as on windows.
+- [ ] **Automatic world backups**
+ System to make automatic backups pf your worlds and configs so you don't get your worlds corrupted.
+- [ ] **Launch arguments/params**
+ A way to add custom parameters to installations so every time you press play the game launches using this ones. 
 - [ ] **Mod manager page**  
  A page to install and manage the mods of your instllations.
 - [ ] **Add something interesting to the main page**  
