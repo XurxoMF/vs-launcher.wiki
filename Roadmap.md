@@ -8,14 +8,14 @@
  A file where all the things ther launcher did get saved so you can send it with your bug report to make it easier to debug.
 - [x] **Linux support**  
  Make the launcher work on Linux with the same functionality as on windows.
+- [x] **Add something interesting to the main page**  
+ Latest update video from Vintage Story YouTube channel.
 - [ ] **Automatic world backups**
  System to make automatic backups pf your worlds and configs so you don't get your worlds corrupted.
 - [ ] **Launch arguments/params**
  A way to add custom parameters to installations so every time you press play the game launches using this ones. 
 - [ ] **Mod manager page**  
  A page to install and manage the mods of your instllations.
-- [ ] **Add something interesting to the main page**  
- Idk what I can add here...
 - [ ] **Auto new game version importer**  
  When a new version of the game is launcher I've to manually install it, compress the files and upload them to the VS Launcher API for you to download. I want to make this automatic. Less work for me and you don't have to wait hours for me to upload it.
 - [ ] **Server support**  
