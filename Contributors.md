@@ -6,11 +6,13 @@ This page is the Hall of Fame with the name of all the contributors this project
 
 # Translators
 - **XurxoMF** - English and Spanish
-- **megabezdelnik** - Russian
-- **liuyujielol** - Simplified Chinese
+- **[megabezdelnik](https://github.com/megabezdelnik)** - Russian
+- **[liuyujielol](https://github.com/liuyujielol)** - Simplified Chinese
 - **LorIlcs** - French
 - **DejFidOFF** - Czech
-- **Brady_The** - German
+- **[BradyThe](https://github.com/BradyThe)** - German
+- **[bruno-cabrita](https://github.com/bruno-cabrita)** - Portuguese
+
 
 # Letter of love!
 Thank you very much for joining me and helping me improve VS Launcher during this time.  
