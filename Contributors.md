@@ -2,7 +2,7 @@ I started this project as a freelance developer, but after a few days many peopl
 This page is the Hall of Fame with the name of all the contributors this project has and will have on the future!
 
 # Developers
-- **XurxoMF**
+- **[XurxoMF](https://github.com/XurxoMF)**
 
 # Translators
 - **[XurxoMF](https://github.com/XurxoMF)** - English and Spanish
