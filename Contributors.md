@@ -5,7 +5,7 @@ This page is the Hall of Fame with the name of all the contributors this project
 - **XurxoMF**
 
 # Translators
-- **XurxoMF** - English and Spanish
+- **[XurxoMF](https://github.com/XurxoMF)** - English and Spanish
 - **[megabezdelnik](https://github.com/megabezdelnik)** - Russian
 - **[liuyujielol](https://github.com/liuyujielol)** - Simplified Chinese
 - **LorIlcs** - French
