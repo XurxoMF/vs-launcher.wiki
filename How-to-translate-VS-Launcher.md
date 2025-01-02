@@ -120,7 +120,6 @@ Now change the title of the Pull Request and add a little description. Then just
 ![create-pr-EDITED](https://github.com/user-attachments/assets/6dcb15f4-e7b9-4dc2-badb-ef4fff2bd7b3)  
 
 ## Sync new updates and translate new keys
-Now you've everything ready to just sync changes when a new commit of VS Launcher is published and translate the new keys added. Now that everything is done this will be easy and it can be done in few steps:  
 
 1. **Sync the official repository with yours**  
 When changes are uploaded to the official repository you have to "copy" them to your repository. This can be done on GitHub. Go to your account, enter your repository and press `Sync fork` and then the green button:  
@@ -136,3 +135,19 @@ To do this just press the sync button on the bottom left corner of Visual Studio
 Now you just have to repeat the same process to translate and send your changes.  
 This ones are steps 1, 2 and 3 from the **Translate and upload changes** part explained before.  
 When new keys are ready I'll ping you on Discord or GitHub to let you know so you can repeat the sync > download > translate > upload process and that's it!
+
+## Add a new language
+
+1. **Create the lang file**  
+To add a new language you just need to add a new `.json` and link it with the app.  
+Go to the folder `src\renderer\src\locales` and create a new `xx-XX.json` with the language-location locales:  
+![imagen](https://github.com/user-attachments/assets/67776ab1-f714-492f-aca8-3dc0ea59ee29)  
+
+2. **Add it to the languages menu**  
+On the `src\renderer\src\` folder there is a `i18n.ts` file.  
+If you open it you'll see how the other languages are set up, just add the import of your language at the bottom of the others and add a new item on the languages array like in the image:  
+![imagen](https://github.com/user-attachments/assets/ef470943-8504-4794-b757-69638b417a4b)  
+
+3. **Translate**  
+Now just close those files, go to the translation menu on the left bar and you'll see the new language you've added!  
+Translate, commit, push and make a pull request... like if the language already existed.
