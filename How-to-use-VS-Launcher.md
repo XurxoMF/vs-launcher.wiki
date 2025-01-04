@@ -33,7 +33,7 @@ Installations are, to make it easy, different game data folders with diferent wo
 3. **Press `Add` button** to save your installation
 4. **DONE!** Now you're ready to play!
 
-## Add an already installed `Installation`
+## Add an already created `Installation`
 If you already had the game installed you probably had a VintagestoryData folder too with your wolds, mods and configs.  
 If this is the case, you can add it to continue with your journey without loosing data.
 1. **Press the ➕ button** at the bottom of the left menu  
