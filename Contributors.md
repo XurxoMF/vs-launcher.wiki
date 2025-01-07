@@ -17,8 +17,6 @@ This page is the Hall of Fame with the name of all the contributors this project
 # Letter of love!
 Thank you very much for joining me and helping me improve VS Launcher during this time.  
 
-I know that I recently published the first version of the launcher but thanks to you the project is growing and improving at a rate that I didn't even expected!  
-
 Thanks a lot to all the translators that contibuted on making VS Launcher multilingual!  
 Thanks a lot to all the players that helped hunting and reporting bugs!  
 Thanks a lot to all the players that downloaded VS Launcher!  
