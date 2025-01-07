@@ -10,7 +10,7 @@ This page is the Hall of Fame with the name of all the contributors this project
 - **[liuyujielol](https://github.com/liuyujielol)** - Simplified Chinese
 - **LorIlcs** - French
 - **DejFidOFF** - Czech
-- **[BradyThe](https://github.com/BradyThe)** - German
+- **[BradyThe](https://github.com/BradyThe) & [GrimFred](https://github.com/GrimFred)** - German
 - **[bruno-cabrita](https://github.com/bruno-cabrita)** - Portuguese
 
 
