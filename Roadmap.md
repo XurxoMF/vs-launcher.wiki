@@ -10,9 +10,9 @@
  Make the launcher work on Linux with the same functionality as on windows.
 - [x] **Add something interesting to the main page**  
  Latest update video from Vintage Story YouTube channel.
-- [ ] **Automatic world backups** (Working on it)
+- [ ] **Automatic world backups** (Working on it)  
  System to make automatic backups pf your worlds and configs so you don't get your worlds corrupted.
-- [ ] **Launch arguments/params** (Implemented. will be released on the v1.1.0)
+- [ ] **Launch arguments/params** (Implemented. will be released on the v1.1.0)  
  A way to add custom parameters to installations so every time you press play the game launches using this ones. 
 - [ ] **Mod manager page**  
  A page to install and manage the mods of your installations.
