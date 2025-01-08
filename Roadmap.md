@@ -10,15 +10,19 @@
  Make the launcher work on Linux with the same functionality as on windows.
 - [x] **Add something interesting to the main page**  
  Latest update video from Vintage Story YouTube channel.
-- [ ] **Automatic world backups**
+- [ ] **Automatic world backups** (Working on it)
  System to make automatic backups pf your worlds and configs so you don't get your worlds corrupted.
-- [ ] **Launch arguments/params**
+- [ ] **Launch arguments/params** (Implemented. will be released on the v1.1.0)
  A way to add custom parameters to installations so every time you press play the game launches using this ones. 
 - [ ] **Mod manager page**  
- A page to install and manage the mods of your instllations.
+ A page to install and manage the mods of your installations.
 - [ ] **Auto new game version importer**  
  When a new version of the game is launcher I've to manually install it, compress the files and upload them to the VS Launcher API for you to download. I want to make this automatic. Less work for me and you don't have to wait hours for me to upload it.
 - [ ] **Server support**  
  A way to install and manage servers! Just install a new server on the version you want, install the mods you need and press start!
 - [ ] **Modpack suport**  
- A way to export your installed mods and send them to your friends as `json` probably so they can import them on the installation they want and all the mods will be automatically installed.
+ A way to export your installed mods and send them to your friends as `.json` probably so they can import them on the installation they want and all the mods will be automatically installed.
+- [ ] **Game configs importer**  
+ A way to import the config from one installation to another so you don't have manually change the graphics, audio, keyboard... settings again.
+- [ ] **Wellcome guide**  
+ A little step by step guide for new people. Little popups teaching you know how to use the launcher the first time you open it.
