@@ -17,7 +17,7 @@
 - [ ] **Mod manager page**  
  A page to install and manage the mods of your installations.
 - [ ] **Auto new game version importer**  
- When a new version of the game is launcher I've to manually install it, compress the files and upload them to the VS Launcher API for you to download. I want to make this automatic. Less work for me and you don't have to wait hours for me to upload it.
+ When a new version of the game is launched I've to manually install it, compress the files and upload them to the VS Launcher API for you to download. I want to make this automatic. Less work for me and you don't have to wait hours for me to upload it.
 - [ ] **Server support**  
  A way to install and manage servers! Just install a new server on the version you want, install the mods you need and press start!
 - [ ] **Modpack suport**  
