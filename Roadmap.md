@@ -25,4 +25,4 @@
 - [ ] **Game configs importer**  
  A way to import the config from one installation to another so you don't have manually change the graphics, audio, keyboard... settings again.
 - [ ] **Wellcome guide**  
- A little step by step guide for new people. Little popups teaching you know how to use the launcher the first time you open it.
+ A little step by step guide for new people. Little popups teaching you how to use the launcher the first time you open it.
