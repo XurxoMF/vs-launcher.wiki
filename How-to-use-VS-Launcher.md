@@ -5,9 +5,15 @@ To play Vintage Story you need to install the version you want to play. This is 
 Here you'll see the list of installed game versions and sections to install, uninstall...  
 
 ## Install a new version
+> [!IMPORTANT]
+> If you already have the game installed go to the next step, there you'll see how to add the already installed version instead of downloading a new one.  
+
 https://github.com/user-attachments/assets/562beeb3-3bc2-421e-b1bf-835bae68434d
 
 ## Add an already installed version
+The default version folder if you installed the game using the official installer is `C:/Users/YourUsername/AppData/Roaming/Vintagestory` (on windows of course.)  
+Don't confuse it with `VintagestoryData`, that's the installation folder.
+
 https://github.com/user-attachments/assets/e156d3ec-36e1-4481-a20f-8c8772c2f9ce
 
 ## Uninstall a version
@@ -21,9 +27,15 @@ This is what an installation is, a folder to save data. Thanks to installations 
 > To create an installation you first need a version installed!
 
 ## Add a new installation
+> [!IMPORTANT]
+> If you already have the game installed go to the next step, there you'll see how to add the already created installation instead of creating a new one.  
+
 https://github.com/user-attachments/assets/0036a7e7-a27b-4ba4-9fa9-a94f20d45ca3
 
 ## Add an already created installation
+The default installation folder if you installed the game using the official installer is `C:/Users/YourUsername/AppData/Roaming/VintagestoryData` (on windows of course.)  
+Don't confuse it with `Vintagestory`, that's the version folder.
+
 https://github.com/user-attachments/assets/8ba33653-babf-447d-b607-e2c9201fba78
 
 ## Edit an installation
