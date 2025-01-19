@@ -1,5 +1,10 @@
 Using VS Launcher is easy. With just a few clicks you'll be ready to play any version you want so, let's see how to do it!
 
+> [!NOTE]
+> VS Launcher will have server support on the future but for now on it's designed to use on the client side.  
+> Make sure to check the Vintage Story Wiki guide before running any server to make sure everything is ok.  
+> If you encounter any issue after using VS Launcher let me know on the Issues tab or Discord so I can help you ^^  
+
 # Versions
 To play Vintage Story you need to install the version you want to play. This is done on the `Versions` page.  
 Here you'll see the list of installed game versions and sections to install, uninstall...  
