@@ -8,11 +8,11 @@ First of all you should know a few things so you don't get lost on the process s
 VS Launcher makes things as easy as possible but you have to know what you're doing and to do that you need to know what each thing is so here is a list with all the terms and concepts you've to know.
 
 - **Versions** / **Game Versions**  
- Versions or Game Versions are the base game files like assets, code, executables... This is what you download on the VS Launcher `Versions` page.  
+ **Versions** or **Game Versions** are the base game files like assets, code, executables... This is what you download on the VS Launcher `Versions` page.  
 - **Installations**  
- Installations are "folders" where the data for each installation is stored. Thsese contains worlds, configs, mods, maps...
+ **Installations** are "folders" where the data for each installation is stored. Thsese contains worlds, configs, mods, maps...
 - **Servers**  
- Servers are similar to regular installations but they wheight a lot less and work a bit different. Servers contains both the Version and the Data(installation) on the same folder and they will only work as server, not as client.  
+ **Servers** are similar to regular **Installations** but they wheight a lot less and work a bit different. **Servers** contains both the **Version** and the **Installation** on the same folder and they will only work as server, not as client.  
  *This is still not developed. It'll be available in a few months.*  
 
 # Install, manage and play the game
@@ -24,7 +24,7 @@ If you already have the game installed you just need to tell VS Launcher where i
 To do this just follow the next steps:
 
 ### Add the Version
-As we said before, Versions are the base game files like assets, code, executables...  
+As we said before, **Versions** are the base game files like assets, code, executables...  
 By default this ones can be found on the next folder:
 - **Windows:** `C:/Users/YourUsername/AppData/Roaming/Vintagestory`
 - **Linux:** The folder where you extracted the `.tat.gz`
@@ -46,12 +46,12 @@ The best option of you don't have the game installed is to use VS Launcher to in
 If you've decided to use VS Launcher to do it just follow the next steps:
 
 ### Install a Version
-As we mentioned before, the first thing you need is the game (Version) so let's intall it:
+As we mentioned before, the first thing you need is the **Version** so let's intall it:
 
 https://github.com/user-attachments/assets/562beeb3-3bc2-421e-b1bf-835bae68434d
 
 ### Add an Installation
-Now that you have the game (Version) installed you need to create a data folder (Installation) to save the world, configs, maps... so let's create one:
+Now that you have the **Version** installed you need to create an **Installation** (data folder) to save the world, configs, maps... so let's create one:
 
 https://github.com/user-attachments/assets/0036a7e7-a27b-4ba4-9fa9-a94f20d45ca3
 
@@ -59,7 +59,7 @@ https://github.com/user-attachments/assets/0036a7e7-a27b-4ba4-9fa9-a94f20d45ca3
 If you don't want to use a **Version** anymore, you want to delete one of your **Installations** to free some space on your disk or you want to change some configurations on your **Installations** you can do it with only a few clicks.
 
 ### Edit an Installation
-Installations have multiple configs like name, **Version** to use, backup configs... and you can edit them whenever you want.  
+**Installations** have multiple configs like name, **Version** to use, backup configs... and you can edit them whenever you want.  
 To do this just check this video:  
 
 https://github.com/user-attachments/assets/8a9404c3-b3fd-4e16-ab1b-e7c815a08683
@@ -70,7 +70,7 @@ Uninstalling a **Version** is as easy as click a button. Just check this video:
 https://github.com/user-attachments/assets/17139b3f-31f7-4777-85d4-02c5d483c34a
 
 ### Delete an Installation
-Deleting installations is easy, just follow this tutorial.
+Deleting **Installations** is easy, just follow this tutorial.
 
 > [!IMPORTANT]
 > If you check the `Delete data` checkbox your world, configs and so on will be deleted FOREVER!  
