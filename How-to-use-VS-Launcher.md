@@ -8,7 +8,7 @@ First of all you should know a few things so you don't get lost on the process s
 VS Launcher makes things as easy as possible but you have to know what you're doing and to do that you need to know what each thing is so here is a list with all the terms and concepts you've to know.
 
 - **Versions** / **Game Versions**  
- Versions or Game Versions are the base game files like assets, code, executables... Thisis what you download on the VS Launcher `Versions` page.  
+ Versions or Game Versions are the base game files like assets, code, executables... This is what you download on the VS Launcher `Versions` page.  
 - **Installations**  
  Installations are "folders" where the data for each installation is stored. Thsese contains worlds, configs, mods, maps...
 - **Servers**  
