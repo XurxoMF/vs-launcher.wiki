@@ -4,7 +4,7 @@ First of all you should know a few things so you don't get lost on the process s
 > [!NOTE]
 > On the right side of the screen you have a dropdown with a table of contents for this page ^^
 
-# Terms and concepts
+# Words and concepts
 VS Launcher makes things as easy as possible but you have to know what you're doing and to do that you need to know what each thing is so here is a list with all the terms and concepts you've to know.
 
 - **Versions** / **Game Versions**  
