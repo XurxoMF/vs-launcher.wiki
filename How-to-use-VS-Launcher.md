@@ -1,56 +1,111 @@
-Using VS Launcher is easy. With just a few clicks you'll be ready to play any version you want so, let's see how to do it!
+Using VS Launcher is easy. With just a few clicks you'll be ready to play any version you want.  
+First of all you should know a few things so you don't get lost on the process so let's start with this litle guide!
 
 > [!NOTE]
-> VS Launcher will have server support on the future but for now on it's designed to use on the client side.  
-> Make sure to check the Vintage Story Wiki guide before running any server to make sure everything is ok.  
-> If you encounter any issue after using VS Launcher let me know on the Issues tab or Discord so I can help you ^^  
+> On the right side of the screen you have a dropdown with a table of contents for this page ^^
 
-# Versions
-To play Vintage Story you need to install the version you want to play. This is done on the `Versions` page.  
-Here you'll see the list of installed game versions and sections to install, uninstall...  
+# Terms and concepts
+VS Launcher makes things as easy as possible but you have to know what you're doing and to do that you need to know what each thing is so here is a list with all the terms and concepts you've to know.
 
-## Install a new version
-> [!IMPORTANT]
-> If you already have the game installed go to the next step, there you'll see how to add the already installed version instead of downloading a new one.  
+- **Versions** / **Game Versions**  
+ Versions or Game Versions are the base game files like assets, code, executables... Thisis what you download on the VS Launcher `Versions` page.  
+- **Installations**  
+ Installations are "folders" where the data for each installation is stored. Thsese contains worlds, configs, mods, maps...
+- **Servers**  
+ Servers are similar to regular installations but they wheight a lot less and work a bit different. Servers contains both the Version and the Data(installation) on the same folder and they will only work as server, not as client.  
+ *This is still not developed. It'll be available in a few months.*  
 
-https://github.com/user-attachments/assets/562beeb3-3bc2-421e-b1bf-835bae68434d
+# Install, manage and play the game
+If you followed the [How to install VS Launcher guide](https://github.com/XurxoMF/vs-launcher/wiki/How-to-install-VS-Launcher) you'll have VS Launcher installed but now you need to install Vintage Story to play it. This means you've to install a **Version** and then create an **Installation** to store all the data.  
+There are two ways of doing this: Install the game from scratch using VS Launcher or import the game if you installed it from the Client Area.  
 
-## Add an already installed version
-The default version folder if you installed the game using the official installer is `C:/Users/YourUsername/AppData/Roaming/Vintagestory` (on windows of course.)  
-Don't confuse it with `VintagestoryData`, that's the installation folder.
+## I've Vintage Story already installed
+If you already have the game installed you just need to tell VS Launcher where it is.  
+To do this just follow the next steps:
+
+### Add the Version
+As we said before, Versions are the base game files like assets, code, executables...  
+By default this ones can be found on the next folder:
+- **Windows:** `C:/Users/YourUsername/AppData/Roaming/Vintagestory`
+- **Linux:** The folder where you extracted the `.tat.gz`
+> Don't confuse it with `VintagestoryData`, that's the Installation(data) folder.
 
 https://github.com/user-attachments/assets/e156d3ec-36e1-4481-a20f-8c8772c2f9ce
 
-## Uninstall a version
-https://github.com/user-attachments/assets/17139b3f-31f7-4777-85d4-02c5d483c34a
-
-# Installations
-Versions are the base game files like code, assets, textures... but to play you need a folder to save your worlds, configs, mod, etc.  
-This is what an installation is, a folder to save data. Thanks to installations you can have multiple saves on the same or different versions of the game.  
-
-> [!IMPORTANT]
-> To create an installation you first need a version installed!
-
-## Add a new installation
-> [!IMPORTANT]
-> If you already have the game installed go to the next step, there you'll see how to add the already created installation instead of creating a new one.  
-
-https://github.com/user-attachments/assets/0036a7e7-a27b-4ba4-9fa9-a94f20d45ca3
-
-## Add an already created installation
-The default installation folder if you installed the game using the official installer is `C:/Users/YourUsername/AppData/Roaming/VintagestoryData` (on windows of course.)  
-Don't confuse it with `Vintagestory`, that's the version folder.
+### Add the Installation
+If you already played the game before installing VS Launcher then you'll have a data folder with all your worlds, configs, maps, mods...  
+By default this ones can be found on the next folder:
+- **Windows:** `C:/Users/YourUsername/AppData/Roaming/VintagestoryData`
+- **Linux:** *I'll check where it is by default and edit this, I've never played on Linux without VS Launcher xD*
+> Don't confuse it with `Vintagestory`, that's the Version(base game files) folder.
 
 https://github.com/user-attachments/assets/8ba33653-babf-447d-b607-e2c9201fba78
 
-## Edit an installation
+## I don't have Vintage Story installed
+The best option of you don't have the game installed is to use VS Launcher to install it but you can also download the game from the Client Area, install it and then follow the stops from the `I've Vintage Story already installed` point.  
+If you've decided to use VS Launcher to do it just follow the next steps:
+
+### Install a Version
+As we mentioned before, the first thing you need is the game (Version) so let's intall it:
+
+https://github.com/user-attachments/assets/562beeb3-3bc2-421e-b1bf-835bae68434d
+
+### Add an Installation
+Now that you have the game (Version) installed you need to create a data folder (Installation) to save the world, configs, maps... so let's create one:
+
+https://github.com/user-attachments/assets/0036a7e7-a27b-4ba4-9fa9-a94f20d45ca3
+
+## Edit and delete Versions and Installations
+If you don't want to use a **Version** anymore, you want to delete one of your **Installations** to free some space on your disk or you want to change some configurations on your **Installations** you can do it with only a few clicks.
+
+### Edit an Installation
+Installations have multiple configs like name, **Version** to use, backup configs... and you can edit them whenever you want.  
+To do this just check this video:  
+
 https://github.com/user-attachments/assets/8a9404c3-b3fd-4e16-ab1b-e7c815a08683
 
-## Delete an installation
+### Uninstall a Version
+Uninstalling a **Version** is as easy as click a button. Just check this video:  
+
+https://github.com/user-attachments/assets/17139b3f-31f7-4777-85d4-02c5d483c34a
+
+### Delete an Installation
+Deleting installations is easy, just follow this tutorial.
+
+> [!IMPORTANT]
+> If you check the `Delete data` checkbox your world, configs and so on will be deleted FOREVER!  
+> If you want to keep them don't check this option so VS Launcher only deletes the **Installation** from the list but keeps the files on the same folder.
+
 https://github.com/user-attachments/assets/eb606a8c-1d96-44f4-9c7e-58031d45d704
 
-# Play the game
-Once you have already installed a version and added an installation now you can play the game.  
-Just select the installation and press `Play`!  
+## Play Vintage Story
+Now you've added your already installed Vintage Story or installed a fresh one using VS Launcher so the only thing that's left is play the game!  
+First you'll need to select the **Installation** you want to use on the dropdown on the left menu and then press play like in the video:  
 
 https://github.com/user-attachments/assets/98391853-bbf5-42fc-a305-607d7e0b8d67
+
+---
+
+# FAQ
+Here is a list with the questions and answers that most users have so if you don't know something check if it's already listed here!  
+If it's not on the list you can ask on the Vintage Story Discord server mod post or on the [Questions & Answers chat](https://github.com/XurxoMF/vs-launcher/discussions/categories/questions-answers).
+
+### How can I update the game to a new version?
+To do this just go to the **Versions** page, [install the **Version**](https://github.com/XurxoMF/vs-launcher/wiki/How-to-use-VS-Launcher/_edit#install-a-version) you want to update your game to and then [edit the **Installation**](https://github.com/XurxoMF/vs-launcher/wiki/How-to-use-VS-Launcher/_edit#install-a-version) to change the **Version** to use.  
+And that's it, easy!
+
+### My worlds have disapeared! Why?
+Make sure you have selected the correct folder on the **Installation** you're using.  
+Go to the **Installations** page and click on the 📁 icon on the installation you're using. If this button throws an error this means something is wrong with that folder, probably permissions. If it opens fine you'll have a `Saves` folder with your worlds, if you don't have this folder the something is not configured the way it should be.  
+You can open a ticket on the [Issues page](https://github.com/XurxoMF/vs-launcher/issues) or ask on the official Vintage Story Discord server mod post.  
+
+> [!IMPORTANT]
+> VS Launcher does not use the game files! It'll only open the game with the --dataPath param so it'll not delete your data.  
+> The only way to delete it is by deleting the **Installation** checking the `Delete data` checkbox.
+
+### My server is not working! Why?
+VS Launcher does NOT support servers by default. You can install a **Version**, create an **Installation** and manually start the game using commands or the server executable but VS Launcher has nothing to do with that.  
+If you want a server but it's not working check the `serverconfig.json` file on the **Installation** folder, the issue may be there.  
+
+> [!IMPORTANT]
+> VS Launcher will have server support on the future but for now on it's designed to use on the client side only.  
