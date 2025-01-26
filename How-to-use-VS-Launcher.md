@@ -4,7 +4,7 @@ First of all you should know a few things so you don't get lost on the process s
 > [!NOTE]
 > On the right side of the screen you have a dropdown with a table of contents for this page ^^
 
-# Words and concepts
+# CONCEPTS
 VS Launcher makes things as easy as possible but you have to know what you're doing and to do that you need to know what each thing is so here is a list with all the terms and concepts you've to know.
 
 - **Versions** / **Game Versions**  
@@ -15,7 +15,7 @@ VS Launcher makes things as easy as possible but you have to know what you're do
  **Servers** are similar to regular **Installations** but they wheight a lot less and work a bit different. **Servers** contains both the **Version** and the **Installation** on the same folder and they will only work as server, not as client.  
  *This is still not developed. It'll be available in a few months.*  
 
-# Install, manage and play the game
+# INSTALL, MANAGE, AND PLAY THE GAME
 If you followed the [How to install VS Launcher guide](https://github.com/XurxoMF/vs-launcher/wiki/How-to-install-VS-Launcher) you'll have VS Launcher installed but now you need to install Vintage Story to play it. This means you've to install a **Version** and then create an **Installation** to store all the data.  
 There are two ways of doing this: Install the game from scratch using VS Launcher or import the game if you installed it from the Client Area.  
 
@@ -86,7 +86,7 @@ https://github.com/user-attachments/assets/98391853-bbf5-42fc-a305-607d7e0b8d67
 
 ---
 
-# Backups
+# BACKUPS
 Backups will save a compressed copy of your data on a separated folder so if your wolrds got corrupted you can just restore a backup and continue playing.
 
 > [!IMPORTANT]
