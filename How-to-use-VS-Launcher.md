@@ -99,27 +99,27 @@ One of the most important things that you can backup are **Installations** and i
 
 ### Configure Installation backups
 First of all you've to go to the config page and select the folder where you want your backups to be stored. There is a default folder in case you don't mind where they're stored.  
-Then go to the **Installation** you want to backup and edit it to configure max backups and if they will be made automaticaly before starting the game or not.
+Then go to the **Installation** you want to backup and edit it to configure max backups and if they will be made automatically before starting the game or not.
 
-VIDEO
+https://github.com/user-attachments/assets/e9aa103e-8969-4c90-acdf-2d93e2d0f2d9
 
 ### Make a Installation backup
 Once you've everything configured you can go to the **Installations** page and click on the backup button on the **Installation** of your choice.  
-Also if you've ir configured to make automatic backups it'll make a backup before starting the game when you press **Play**.
+Also if you've it configured to make automatic backups it'll make a backup before starting the game when you press **Play**.
 
-VIDEO
+https://github.com/user-attachments/assets/981f0395-aecc-48c5-9967-1234e86a6076
 
 ### Restore Installation backups
 If something broke on that installation you can restore a backup going to the **Installations** page, clicking on the three dots button on the **Installation** you want and then the restore backup button.  
 There you'll be able to delete backups and restore them by clicking the restore backup button.
 
-VIDEO
+https://github.com/user-attachments/assets/3878e454-10e1-476b-be29-c1f4add34ba8
 
 ### Delete Installation backups
 If you want to delete some backups to free some disk space you can just go to the **Installations** page, click the three dots button on the **Installation** you want and then the restore backup button.  
 On that page you can delete the backups by clicking the trash can button.
 
-VIDEO
+https://github.com/user-attachments/assets/cb5d3c08-e225-42c2-b508-0bce9f784f88
 
 ---
 
