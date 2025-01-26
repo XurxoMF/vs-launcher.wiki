@@ -5,13 +5,14 @@ This page is the Hall of Fame with the name of all the contributors this project
 - **[XurxoMF](https://github.com/XurxoMF)**
 
 # Translators
-- **[XurxoMF](https://github.com/XurxoMF)** - English and Spanish
+- **[XurxoMF](https://github.com/XurxoMF)** - English and Spanish (Spain)
 - **[megabezdelnik](https://github.com/megabezdelnik)** - Russian
 - **[liuyujielol](https://github.com/liuyujielol)** - Simplified Chinese
 - **LorIlcs** - French
 - **DejFidOFF** - Czech
 - **[BradyThe](https://github.com/BradyThe) & [GrimFred](https://github.com/GrimFred)** - German
 - **[bruno-cabrita](https://github.com/bruno-cabrita)** - Portuguese
+- **Dennisjeee** - Dutch (Netherlands)
 
 
 # Letter of love!
