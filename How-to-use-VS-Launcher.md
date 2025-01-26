@@ -86,6 +86,43 @@ https://github.com/user-attachments/assets/98391853-bbf5-42fc-a305-607d7e0b8d67
 
 ---
 
+# Backups
+Backups will save a compressed copy of your data on a separated folder so if your wolrds got corrupted you can just restore a backup and continue playing.
+
+> [!IMPORTANT]
+> Backups are not a 100% secure, if the world was already damaged there is nothing you can do about it.  
+> I have tried them many times and they have never failed but they may fail at some point, I hope they don't.
+
+## Installation backups
+One of the most important things that you can backup are **Installations** and it's easier than ever.  
+**Installation** backups contains EVERYTHING inside the **Installation** folder like worlds, mods, configs...
+
+### Configure Installation backups
+First of all you've to go to the config page and select the folder where you want your backups to be stored. There is a default folder in case you don't mind where they're stored.  
+Then go to the **Installation** you want to backup and edit it to configure max backups and if they will be made automaticaly before starting the game or not.
+
+VIDEO
+
+### Make a Installation backup
+Once you've everything configured you can go to the **Installations** page and click on the backup button on the **Installation** of your choice.  
+Also if you've ir configured to make automatic backups it'll make a backup before starting the game when you press **Play**.
+
+VIDEO
+
+### Restore Installation backups
+If something broke on that installation you can restore a backup going to the **Installations** page, clicking on the three dots button on the **Installation** you want and then the restore backup button.  
+There you'll be able to delete backups and restore them by clicking the restore backup button.
+
+VIDEO
+
+### Delete Installation backups
+If you want to delete some backups to free some disk space you can just go to the **Installations** page, click the three dots button on the **Installation** you want and then the restore backup button.  
+On that page you can delete the backups by clicking the trash can button.
+
+VIDEO
+
+---
+
 # FAQ
 Here is a list with the questions and answers that most users have so if you don't know something check if it's already listed here!  
 If it's not on the list you can ask on the Vintage Story Discord server mod post or on the [Questions & Answers chat](https://github.com/XurxoMF/vs-launcher/discussions/categories/questions-answers).
